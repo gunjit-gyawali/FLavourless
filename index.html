@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip a Coin</title>
+</head>
+<body>
+    <h1>
+        <center>Flip a Coin</center>
+    </h1>
+    <hr>
+    <marquee direction="right"><h2>Don't have a Coin? Use me!</h2></marquee>
+    <hr>
+    <br>
+    <center><button onclick="func()">Flip a Coin</button></center>
+    <br>
+    <center><h1 id="ans"></h1></center>
+    <hr>
+    <center><h2>This website is made to help the user take 50-50 decision wheare coin is not avalible.</h2></center>
+    <center><a href="https://gunjitgyawali.github.io/.com/" target="_blank"><h3>Know the devloper.</h3></a></center>
+    <hr>
+    <center>
+        <h2>Answer a quick question. <br> <br>How many sides does a coin have?</h2>
+    </center>
+    <center>
+        <input type="text" id="sides"> <button onclick="side()">Check Answer</button>
+    </center>
+
+    <script>
+        function func(){
+            let a = Math.random();
+            if ( a<0.5 ){
+                document.getElementById("ans").innerHTML = "Its a Head!";
+            } else {
+                document.getElementById("ans").innerHTML = "Its a Tail!";
+            }
+        };
+
+        function side() {
+            let a = document.getElementById("sides").value.toLowerCase();
+
+            if (a=="2" || a =="two"){
+                alert("Its Correct!");
+            } else {
+                alert("Its Wrong!");
+            }
+        }
+    </script>
+</body>
+</html>
